@@ -22,5 +22,10 @@ let package = Package(
             name: "FolderMirrorChecks",
             dependencies: ["FolderMirrorCore"]
         ),
+        // Benchmarks: `swift run -c release FolderMirrorBench` (add --quick for a shorter run).
+        .executableTarget(
+            name: "FolderMirrorBench",
+            dependencies: ["FolderMirrorCore"]
+        ),
     ]
 )

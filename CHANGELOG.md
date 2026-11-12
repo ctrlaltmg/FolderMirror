@@ -11,3 +11,4 @@ First public release.
 - Safety: deletion dry run before mirroring, large-deletion hold (default 500), empty-source hold, risky destinations refused.
 - Recovery: retries with back-off, waits for unplugged destinations, full re-check after sleep, drive mount and every 10 minutes.
 - Start at Login, log rotation, end-to-end checks (`swift run FolderMirrorChecks`).
+- Benchmarks (`swift run -c release FolderMirrorBench`), technical documentation and benchmark notes in `docs/`.
